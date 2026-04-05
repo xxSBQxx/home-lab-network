@@ -25,6 +25,3 @@ This project demonstrates a virtual enterprise IT environment built using VMware
 
 ## 📊 Outcome
 Successfully built a working enterprise-style lab environment and tested real-world network scenarios including failures and troubleshooting.
-
-## 📸 Screenshots
-(Add screenshots here later)
